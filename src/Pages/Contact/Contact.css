@@ -1,0 +1,146 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: all 0.5s;
+    font-family: sans-serif;
+}
+
+.errorcard {
+    width: 1140px;
+    height: 480px;
+    border-radius: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    background-color: #e8e7e7;
+}
+
+.umarcontacth1 {
+    font-size: 24px;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.umarcontactp {
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.getintouch {
+    font-size: 27px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 185px;
+    margin-top: 100px;
+}
+
+.dfg {
+    width: 750px;
+    height: 180px;
+    border: 1px solid #e8e7e7;
+    resize: vertical;
+    margin-left: 185px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    padding-top: 10px;
+    padding-left: 20px;
+    border-radius: 5px;
+    white-space: normal;
+    word-wrap: break-word;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+.ghj {
+    display: flex;
+    gap: 40px;
+}
+
+.pkm {
+    display: flex;
+    gap: 20px;
+}
+
+.fa-house {
+    font-size: 30px;
+}
+
+.fa-mobile {
+    font-size: 30px;
+    width: 34px;
+}
+
+.fa-message {
+    font-size: 30px;
+    width: 34px;
+}
+
+.umarcontacth2 {
+    font-size: 18px;
+    color: #2A2A2A;
+    font-weight: 400;
+}
+
+.umarcontactpp {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    color: #8A8A8A;
+}
+
+.ij {
+    height: 180px;
+    display: grid;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.dfc {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: 185px;
+    margin-top: 20px;
+}
+
+.thesame {
+    width: 360px;
+    height: 50px;
+    padding-left: 20px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #e8e7e7;
+}
+
+.nosame {
+    width: 750px;
+    height: 50px;
+    padding-left: 20px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #e8e7e7;
+    margin-left: 185px;
+    margin-top: 20px;
+}
+
+.csendbtn {
+    width: 180px;
+    height: 53px;
+    background-color: #F81C1C;
+    border: none;
+    color: white;
+    font-size: 16px;
+    margin-left: 185px;
+    margin-top: 40px;
+    margin-bottom: 100px;
+    cursor: pointer;
+}
+
+.csendbtn:hover {
+    background-color: transparent;
+    border: 2px solid #F81C1C;
+    color: #F81C1C;
+}

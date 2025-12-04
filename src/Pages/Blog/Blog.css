@@ -1,0 +1,352 @@
+/* Blog.css */
+
+.Blog-top {
+    width: 100%;
+    height: 450px;
+    background: url(../../Assets/image\ copy\ 6.png) no-repeat center/cover;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+}
+
+.Blog-top::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.Blog-top h1 {
+    font-size: 45px;
+    font-family: Rufina, serif;
+    color: white;
+    z-index: 3;
+}
+
+.Blog-top p {
+    font-size: 15px;
+    font-family: "Roboto", sans-serif;
+    color: white;
+    z-index: 3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+}
+
+.blog-container {
+    max-width: 1170px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Chap tomon - Blog postlar */
+.blog-main {
+    width: 780px;
+    padding: 0 15px;
+}
+
+/* O'ng tomon - Sidebar */
+.blog-sidebar {
+    width: 390px;
+    padding: 0 15px;
+}
+
+/* Blog Card */
+.blog-card {
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.blog-card-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.blog-card-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-date {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #ff3d3d;
+    color: #fff;
+    text-align: center;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.blog-date .day {
+    font-size: 24px;
+    font-weight: 700;
+    display: block;
+}
+
+.blog-date .month {
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.blog-card-content {
+    padding: 25px 0;
+}
+
+.blog-card-content h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #2a2a2a;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.blog-card-content h2:hover {
+    color: #ff3d3d;
+    cursor: pointer;
+}
+
+.blog-card-content p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.blog-meta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 13px;
+    color: #999;
+}
+
+.blog-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.blog-meta span:hover {
+    color: #ff3d3d;
+    cursor: pointer;
+}
+
+/* Sidebar Styles */
+.sidebar-widget {
+    margin-bottom: 40px;
+}
+
+.sidebar-widget h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2a2a2a;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    border-radius: 6px 0 0 6px;
+}
+
+.search-box button {
+    height: 50px;
+    background-color: #ff3d3d;
+    color: #fff;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    margin-top: 30px;
+    border-radius: 0 6px 6px 0;
+}
+
+.search-box button:hover {
+    background-color: #e62e2e;
+}
+
+/* Category List */
+.category-list {
+    list-style: none;
+}
+
+.category-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+}
+
+.category-list li:hover {
+    color: #ff3d3d;
+}
+
+.category-list li span {
+    color: #999;
+}
+
+/* Recent Posts */
+.recent-post {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.recent-post-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 5px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.recent-post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recent-post-content h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2a2a2a;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.recent-post-content h4:hover {
+    color: #ff3d3d;
+    cursor: pointer;
+}
+
+.recent-post-content span {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Tag Clouds */
+.tag-clouds {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-clouds span {
+    background-color: #f5f5f5;
+    padding: 8px 18px;
+    border-radius: 3px;
+    font-size: 13px;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tag-clouds span:hover {
+    background-color: #ff3d3d;
+    color: #fff;
+}
+
+/* Instagram Feeds */
+.instagram-feeds {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.instagram-feeds img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.instagram-feeds img:hover {
+    opacity: 0.7;
+}
+
+/* Newsletter */
+.newsletter-box input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    outline: none;
+    font-size: 14px;
+}
+
+.newsletter-box button {
+    width: 100%;
+    background-color: #ff3d3d;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-box button:hover {
+    background-color: #e62e2e;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.pagination button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #eee;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.pagination button:hover,
+.pagination button.active {
+    background-color: #ff3d3d;
+    color: #fff;
+    border-color: #ff3d3d;
+}
