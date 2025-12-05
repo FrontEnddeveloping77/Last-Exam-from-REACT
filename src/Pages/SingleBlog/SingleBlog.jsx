@@ -184,7 +184,7 @@ const SingleBlog = () => {
                                         <Link to="#">The Amazing Hubble</Link>
                                         <span>02 Hours ago</span>
                                     </div>
-                                </div>
+                                </div>n
 
                                 <div className="recent-post">
                                     <div className="post-thumb">

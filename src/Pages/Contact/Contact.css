@@ -28,6 +28,8 @@
     font-size: 12px;
     font-weight: 500;
     margin-top: 20px;
+    text-align: center;
+    padding: 0 20px;
 }
 
 .getintouch {
@@ -143,4 +145,312 @@
     background-color: transparent;
     border: 2px solid #F81C1C;
     color: #F81C1C;
+}
+
+/* ==================== MEDIA QUERIES ==================== */
+
+/* Large Devices (Laptops/Desktops - 1200px va undan kichik) */
+@media screen and (max-width: 1200px) {
+    .errorcard {
+        width: 95%;
+        height: 400px;
+        margin: 0 auto;
+    }
+
+    .getintouch {
+        margin-left: 50px;
+    }
+
+    .dfg {
+        width: calc(100% - 400px);
+        margin-left: 50px;
+    }
+
+    .ghj {
+        gap: 30px;
+    }
+
+    .dfc {
+        margin-left: 50px;
+    }
+
+    .thesame {
+        width: 300px;
+    }
+
+    .nosame {
+        width: calc(100% - 400px);
+        margin-left: 50px;
+    }
+
+    .csendbtn {
+        margin-left: 50px;
+    }
+}
+
+/* Medium Devices (Tablets - 992px va undan kichik) */
+@media screen and (max-width: 992px) {
+    .errorcard {
+        width: 90%;
+        height: 350px;
+    }
+
+    .umarcontacth1 {
+        font-size: 20px;
+        padding: 0 15px;
+    }
+
+    .getintouch {
+        margin-left: 30px;
+        font-size: 24px;
+        margin-top: 70px;
+    }
+
+    .ghj {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .dfg {
+        width: 90%;
+        margin-left: 30px;
+    }
+
+    .ij {
+        margin-left: 30px;
+        height: auto;
+        gap: 25px;
+    }
+
+    .dfc {
+        margin-left: 30px;
+        gap: 20px;
+    }
+
+    .thesame {
+        width: 280px;
+    }
+
+    .nosame {
+        width: 90%;
+        margin-left: 30px;
+    }
+
+    .csendbtn {
+        margin-left: 30px;
+    }
+}
+
+/* Small Devices (Landscape Phones - 768px va undan kichik) */
+@media screen and (max-width: 768px) {
+    .errorcard {
+        width: 95%;
+        height: 300px;
+        padding: 20px;
+    }
+
+    .umarcontacth1 {
+        font-size: 18px;
+    }
+
+    .umarcontactp {
+        font-size: 11px;
+    }
+
+    .getintouch {
+        margin-left: 20px;
+        font-size: 22px;
+        margin-top: 50px;
+    }
+
+    .dfg {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        height: 150px;
+    }
+
+    .ij {
+        margin-left: 20px;
+    }
+
+    .umarcontacth2 {
+        font-size: 16px;
+    }
+
+    .umarcontactpp {
+        font-size: 14px;
+    }
+
+    .dfc {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 20px;
+        gap: 15px;
+    }
+
+    .thesame {
+        width: calc(100% - 40px);
+    }
+
+    .nosame {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+    }
+
+    .csendbtn {
+        margin-left: 20px;
+        width: 160px;
+        height: 48px;
+        font-size: 14px;
+        margin-top: 30px;
+        margin-bottom: 60px;
+    }
+
+    .pkm {
+        gap: 15px;
+    }
+
+    .fa-house,
+    .fa-mobile,
+    .fa-message {
+        font-size: 24px;
+    }
+}
+
+/* Extra Small Devices (Portrait Phones - 576px va undan kichik) */
+@media screen and (max-width: 576px) {
+    .Blog-top h1 {
+        font-size: 28px;
+    }
+
+    .Blog-top p {
+        font-size: 14px;
+    }
+
+    .errorcard {
+        width: 95%;
+        height: 250px;
+        padding: 15px;
+    }
+
+    .umarcontacth1 {
+        font-size: 16px;
+    }
+
+    .umarcontactp {
+        font-size: 10px;
+    }
+
+    .getintouch {
+        margin-left: 15px;
+        font-size: 20px;
+        margin-top: 40px;
+    }
+
+    .dfg {
+        width: calc(100% - 30px);
+        margin-left: 15px;
+        height: 130px;
+        padding-left: 15px;
+        font-size: 13px;
+    }
+
+    .ij {
+        margin-left: 15px;
+        gap: 20px;
+    }
+
+    .umarcontacth2 {
+        font-size: 14px;
+    }
+
+    .umarcontactpp {
+        font-size: 12px;
+    }
+
+    .dfc {
+        margin-left: 15px;
+    }
+
+    .thesame {
+        width: calc(100% - 30px);
+        height: 45px;
+        font-size: 13px;
+    }
+
+    .nosame {
+        width: calc(100% - 30px);
+        margin-left: 15px;
+        height: 45px;
+        font-size: 13px;
+    }
+
+    .csendbtn {
+        margin-left: 15px;
+        width: 140px;
+        height: 45px;
+        font-size: 13px;
+        margin-top: 25px;
+        margin-bottom: 50px;
+    }
+
+    .pkm {
+        gap: 12px;
+    }
+
+    .fa-house,
+    .fa-mobile,
+    .fa-message {
+        font-size: 20px;
+    }
+
+    .fa-mobile,
+    .fa-message {
+        width: 28px;
+    }
+}
+
+/* Very Small Devices (375px va undan kichik) */
+@media screen and (max-width: 375px) {
+    .errorcard {
+        height: 220px;
+        padding: 10px;
+    }
+
+    .umarcontacth1 {
+        font-size: 14px;
+    }
+
+    .umarcontactp {
+        font-size: 9px;
+    }
+
+    .getintouch {
+        font-size: 18px;
+        margin-top: 30px;
+    }
+
+    .dfg {
+        height: 120px;
+    }
+
+    .umarcontacth2 {
+        font-size: 13px;
+    }
+
+    .umarcontactpp {
+        font-size: 11px;
+    }
+
+    .csendbtn {
+        width: 120px;
+        height: 42px;
+        font-size: 12px;
+    }
+
+    .fa-house,
+    .fa-mobile,
+    .fa-message {
+        font-size: 18px;
+    }
 }
